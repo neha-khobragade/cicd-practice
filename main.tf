@@ -1,13 +1,3 @@
-terraform {
-  required_providers {
-    google = {
-      source = "hashicorp/google"
-
-    }
-  }
-  backend "gcs" {
-    bucket = "cicd-bucket"
-  }
 provider "google" {
   project = "reliable-vector-511307-h6"
   region  = "asia-south1"
@@ -29,5 +19,4 @@ resource "google_compute_instance" "vm-parwez" {
     network = "default"
     access_config {}
   }
-}
 }
